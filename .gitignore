@@ -100,3 +100,6 @@ backend/ai_tts/audio_data/*.m4a
 backend/ai_tts/audio_data/*.ogg
 *.pth
 *.pt
+# 지식그래프·워크트리
+graphify-out/
+.worktrees/
